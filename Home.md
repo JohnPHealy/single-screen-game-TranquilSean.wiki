@@ -88,9 +88,19 @@ During playtesting I had 3 written reviews and 2 verbal reviews. I also got to p
 * Shoot correctly.
 * More Enemies.
 * Make goal more obvious.
-Can size of platforms.
+* Change size of platforms.
 
+After the Playtest. I read through my responses and did the following edits
+* Edited the platform layout.
+* Tweaked my players movement speed.
+* Expanded the camera at the button also so players could see an area be unlocked. 
+* Researched how to add coins collectables that function with the score UI and so to help guide the players to end goal. 
 
 ## CREDITS
 
 Assets: [Sum Studio's Pixel Tiles For Side Scroller](https://assetstore.unity.com/packages/2d/textures-materials/tiles/pixel-tiles-for-side-scroller-141838)
+
+## REFERENCES
+
+Lotosos Youtube: [Unity: How to Make a Coin Pickup System](https://www.youtube.com/watch?v=vvzXXkJx3BY)
+John Healy Youtube: [Game Tools 1 - 2021](https://www.youtube.com/watch?v=b099hZGyzdQ&list=PLaqyIrnM7VZf6hlpEGDiHLZj7CTDtqhU3)
