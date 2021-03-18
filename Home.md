@@ -53,18 +53,21 @@ Each area was activate with a box collider and Cinemachine trigger Script that s
 
 ## UI & MENU
 
-![Menu](https://media.discordapp.net/attachments/822187451237400588/822240779464474634/unknown.png)![PAUSE](https://media.discordapp.net/attachments/822187451237400588/822240611448913931/unknown.png)
+![Menu](https://media.discordapp.net/attachments/822187451237400588/822240779464474634/unknown.png)
 
-Game Starts with a menu for the player with 2 options, **PLAY ** or **CONTROLS**, Control opens a sub menu shown below, Play un-pauses the game,  removes menu and allows player to move. 
-
-Players can press 'P' during the game and a third option to respawn back at checkpoint or starting area appears. Unfortunately I didn't know how to code a restart button. 
+Game Starts with a menu for the player with 2 options
+* **PLAY:** > Un-pauses the game,  removes menu and allows player to move. 
+* **CONTROLS:**  > Control opens a sub menu shown below.
 ![CONTROLS](https://media.discordapp.net/attachments/822187451237400588/822215058779930654/unknown.png)
 
 The control sub menu pops up to the side of the screen and display the game's controls. To exit/remove menu players can click on the 'X' button in top left corner.
 
+![PAUSE](https://media.discordapp.net/attachments/822187451237400588/822240611448913931/unknown.png)
+Players can press 'P' during the game and a third option to respawn back at checkpoint or starting area appears. Unfortunately I didn't know how to code a restart button. 
+
 ![GameOVER](https://cdn.discordapp.com/attachments/822187451237400588/822240325933203487/unknown.png)
 
-The "Game Over" menu appears at when player reaches the end goal/exit. I would of like to restart game, but in my attempts the enemies and collectables would respawn and because of how I coded the players checkpoint. Player would start in wrong area.
+The "Game Over" menu appears at when player reaches the end goal/exit. I would of like to restart game, but in my attempts the enemies and collectables would not respawn and because of how I coded the players checkpoint. Players would start in wrong area.
 
 ## PLAYTESTING & FEEDBACK
 
