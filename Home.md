@@ -41,7 +41,7 @@ The level up and running with the basics scripts in tutorials.
 
 I create 4 cameras.
 1. Single Screen Camera. (shows whole level)
-2. Camera to Follow Player. (zoom in view of player with a deadzone and confined to level borders)
+2. Camera to Follow Player. (zoom in view of player with a dead zone and confined to level borders)
 3. Camera for Water/Platform Area. (Zoomed out view to make the platform jumps easier)
 4. Camera for Button Cave Area. (helps show a trigger event)
 
@@ -53,13 +53,40 @@ Each area was activate with a box collider and Cinemachine trigger Script that s
 
 ## UI & MENU
 
-![Menu](https://media.discordapp.net/attachments/822187451237400588/822240779464474634/unknown.png)![PAUSE](https://media.discordapp.net/attachments/822187451237400588/822240611448913931/unknown.png)![CONTROLS](https://media.discordapp.net/attachments/822187451237400588/822215058779930654/unknown.png)![GameOVER](https://cdn.discordapp.com/attachments/822187451237400588/822240325933203487/unknown.png)
+![Menu](https://media.discordapp.net/attachments/822187451237400588/822240779464474634/unknown.png)![PAUSE](https://media.discordapp.net/attachments/822187451237400588/822240611448913931/unknown.png)
 
+Game Starts with a menu for the player with 2 options, **PLAY ** or **CONTROLS**, Control opens a sub menu shown below, Play un-pauses the game,  removes menu and allows player to move. 
 
+Players can press 'P' during the game and a third option to respawn back at checkpoint or starting area appears. Unfortunately I didn't know how to code a restart button. 
+![CONTROLS](https://media.discordapp.net/attachments/822187451237400588/822215058779930654/unknown.png)
+
+The control sub menu pops up to the side of the screen and display the game's controls. To exit/remove menu players can click on the 'X' button in top left corner.
+
+![GameOVER](https://cdn.discordapp.com/attachments/822187451237400588/822240325933203487/unknown.png)
+
+The "Game Over" menu appears at when player reaches the end goal/exit. I would of like to restart game, but in my attempts the enemies and collectables would respawn and because of how I coded the players checkpoint. Player would start in wrong area.
 
 ## PLAYTESTING & FEEDBACK
 
-## FINAL EDITS
+During playtesting I had 3 written reviews and 2 verbal reviews. I also got to playtest other games and take inspiration from what my classmates had created.
+
+### Negatives/Issues
+* The character moved a little too fast so was a little hard to control
+* Not knowing where to go, I wasn't sure what the goal was
+* trying to get on small platforms, because of the speed
+
+### Positives
+* The game looks really nice and the jumping around was fun.
+* I loved the beautiful areas, snappy controls, and various 'secret' areas (chest) it made the world really feel fleshed out.
+* long sections with enemies.
+
+### Requested Additions/Fixes
+* The movement being too fast was all.
+* Shoot correctly.
+* More Enemies.
+* Make goal more obvious.
+Can size of platforms.
+
 
 ## CREDITS
 
