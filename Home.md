@@ -52,7 +52,8 @@ Each area was activate with a box collider and Cinemachine trigger Script that s
 * Display End Screen
 
 ## UI & MENU
-![Menuv1](https://media.discordapp.net/attachments/822187451237400588/822190571065704479/Menu01.png) ![Pause Menu](https://media.discordapp.net/attachments/822187451237400588/822190581853585468/Menu02.png) ![Control Menu](https://media.discordapp.net/attachments/822187451237400588/822190557336961055/Controls.png)
+
+![MENU](https://cdn.discordapp.com/attachments/822187451237400588/822215058779930654/unknown.png)![PAUSE](https://media.discordapp.net/attachments/822187451237400588/822240611448913931/unknown.png)![CONTROLS](https://media.discordapp.net/attachments/822187451237400588/822215058779930654/unknown.png)![GameOVER](https://cdn.discordapp.com/attachments/822187451237400588/822240325933203487/unknown.png)
 
 
 
