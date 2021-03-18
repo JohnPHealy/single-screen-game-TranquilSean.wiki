@@ -9,6 +9,8 @@ Character Sprites & Background were created by me.
 
 ## WHITEBOX
 
+## DESIGN
+
 ## UI & MENU
 
 ## PLAYTESTING & FEEDBACK
