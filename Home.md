@@ -27,16 +27,26 @@ I used my art from Design Practice for the Sprites of the Player and Enemies.
 
 The is level up and running with the basics.
 * Inputs Controls & Script
-* * A = Left
-* * D = Right
-* * SPACE = Jump
+>  * A = Left
+>  * D = Right
+>  * SPACE = Jump
 
 * Movement Script
 
 ## CINEMACHINE
 
+I create 4 cameras.
+1. Single Screen Camera. (shows whole level)
+2. Camera to Follow Player. (zoom in view of player with a deadzone and confined to level borders)
+3. Camera for Water/Platform Area. (Zoomed out view to make the platform jumps easier)
+4. Camera for Button Cave Area. (helps show a trigger event)
+
+Each area was activate with a box collider and Cinemachine trigger Script that switches from one camera to another. I also created a button in game that when the player collides with it, the sprite changes from red to green, ON/OFF, and a barricade is remove to allow access to a once closed off area.
 
 ## UI & MENU
+![Menuv1](https://media.discordapp.net/attachments/822187451237400588/822190571065704479/Menu01.png) ![Pause Menu](https://media.discordapp.net/attachments/822187451237400588/822190581853585468/Menu02.png) ![Control Menu](https://media.discordapp.net/attachments/822187451237400588/822190557336961055/Controls.png)
+
+
 
 ## PLAYTESTING & FEEDBACK
 
