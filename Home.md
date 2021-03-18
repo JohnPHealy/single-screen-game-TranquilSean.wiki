@@ -25,13 +25,17 @@ I used my art from Design Practice for the Sprites of the Player and Enemies.
 
 ![Level with SpriteSheet](https://cdn.discordapp.com/attachments/822187451237400588/822199282525798430/unknown.png)
 
-The is level up and running with the basics.
-* Inputs Controls & Script
+The level up and running with the basics scripts in tutorials.
+* Inputs Controls & Script (Didn't use Mouse to control player because when with control menu I had left click set to exit menu)
 >  * A = Left
 >  * D = Right
+>  * P = Pause
+>  * F = Shoot (Doesn't work as intended)
 >  * SPACE = Jump
 
 * Movement Script
+* AI Enemy Patrolling
+* Player Combat
 
 ## CINEMACHINE
 
@@ -41,7 +45,11 @@ I create 4 cameras.
 3. Camera for Water/Platform Area. (Zoomed out view to make the platform jumps easier)
 4. Camera for Button Cave Area. (helps show a trigger event)
 
-Each area was activate with a box collider and Cinemachine trigger Script that switches from one camera to another. I also created a button in game that when the player collides with it, the sprite changes from red to green, ON/OFF, and a barricade is remove to allow access to a once closed off area.
+![Cinemachine in Unity](https://media.discordapp.net/attachments/822187451237400588/822214170765164584/unknown.png)
+
+Each area was activate with a box collider and Cinemachine trigger Script that switches from one camera to another. I also used Cinemachine Trigger Scripts to
+* a button in game that when the player collides with it, the sprite changes from red to green, ON/OFF, and a barricade is remove to allow access to a once closed off area.
+* Display End Screen
 
 ## UI & MENU
 ![Menuv1](https://media.discordapp.net/attachments/822187451237400588/822190571065704479/Menu01.png) ![Pause Menu](https://media.discordapp.net/attachments/822187451237400588/822190581853585468/Menu02.png) ![Control Menu](https://media.discordapp.net/attachments/822187451237400588/822190557336961055/Controls.png)
