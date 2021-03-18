@@ -11,9 +11,9 @@ The player starts in a cave and must climb/jump out of it. There are Wind/elevat
 ## WHITEBOX
 ![White Box](https://media.discordapp.net/attachments/822187451237400588/822189460896088114/WhiteBox.png?width=720&height=451)
 
-I used a tile map and the prefabs created in class to map out a simple layout to the level, changing a bit of the layout and adding.
+With a TileGrid, assets taken from Unity Store and the prefabs created in class I mapped out a simple layout to the level, changing a bits from my original sketch/idea.
 
-**Red Boxes ** are the Area Effectors that function as elevators.
+**Red Boxes** are the Area Effectors that function as elevators.
 
 **Blue Boxes** are Buoyancy Effectors that will let player float, avoid fall damage.
 
@@ -21,7 +21,19 @@ I used a tile map and the prefabs created in class to map out a simple layout to
 ### Character Sprite:
 ![Character](https://media.discordapp.net/attachments/822187451237400588/822194300146024468/CharacterSprite.png) ![Enemy Sprite](https://media.discordapp.net/attachments/822187451237400588/822194883238297691/Enemy.png)
 
-I used my art from Design Practice for the Sprites of the Player and Enemies.
+I used my art from Design Practice for the Sprites of the Player and Enemies. 
+
+![Level with SpriteSheet](https://cdn.discordapp.com/attachments/822187451237400588/822199282525798430/unknown.png)
+
+The is level up and running with the basics.
+* Inputs Controls & Script
+* * A = Left
+* * D = Right
+* * SPACE = Jump
+
+* Movement Script
+
+## CINEMACHINE
 
 
 ## UI & MENU
