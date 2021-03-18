@@ -5,15 +5,16 @@
 Character Sprites & Background were created by me.
 
 
-##CONCEPT
+## CONCEPT
 
-##WHITEBOX
+## WHITEBOX
 
-##UI & MENU
+## UI & MENU
 
-##PLAYTESTING & FEEDBACK
+## PLAYTESTING & FEEDBACK
 
-##FINAL EDITS
+## FINAL EDITS
 
-##CREDITS
+## CREDITS
+
 **Credit** Assets: [Sum Studio's Pixel Tiles For Side Scroller](https://assetstore.unity.com/packages/2d/textures-materials/tiles/pixel-tiles-for-side-scroller-141838)
