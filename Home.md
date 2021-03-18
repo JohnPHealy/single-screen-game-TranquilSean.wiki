@@ -53,7 +53,7 @@ Each area was activate with a box collider and Cinemachine trigger Script that s
 
 ## UI & MENU
 
-![MENU](https://cdn.discordapp.com/attachments/822187451237400588/822215058779930654/unknown.png)![PAUSE](https://media.discordapp.net/attachments/822187451237400588/822240611448913931/unknown.png)![CONTROLS](https://media.discordapp.net/attachments/822187451237400588/822215058779930654/unknown.png)![GameOVER](https://cdn.discordapp.com/attachments/822187451237400588/822240325933203487/unknown.png)
+![Menu](https://media.discordapp.net/attachments/822187451237400588/822240779464474634/unknown.png)![PAUSE](https://media.discordapp.net/attachments/822187451237400588/822240611448913931/unknown.png)![CONTROLS](https://media.discordapp.net/attachments/822187451237400588/822215058779930654/unknown.png)![GameOVER](https://cdn.discordapp.com/attachments/822187451237400588/822240325933203487/unknown.png)
 
 
 
