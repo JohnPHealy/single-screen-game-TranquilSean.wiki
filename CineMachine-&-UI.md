@@ -40,11 +40,11 @@ Game begins in a menu for the player with 2 options
 
 ![CONTROLS](https://media.discordapp.net/attachments/822187451237400588/822215058779930654/unknown.png)
 
-The control sub menu pops up to the side of the screen and display the game's controls. To exit/remove menu players can click on the 'X' button in top left corner.
+The control sub menu pops up to the side of the screen and display the game's controls. To exit/remove menu players can click on the **'X'** button in top left corner.
 
 ![PAUSE](https://media.discordapp.net/attachments/822187451237400588/822240611448913931/unknown.png)
 
-Players can press 'P' during the game and a third option to respawn back at checkpoint or starting area appears.
+Players can press **'P'** during the game and a third option to respawn back at checkpoint or starting area appears.
 
 ![GameOVER](https://cdn.discordapp.com/attachments/822187451237400588/822240325933203487/unknown.png)
 
