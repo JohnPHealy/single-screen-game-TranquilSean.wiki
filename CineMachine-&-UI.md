@@ -1,5 +1,5 @@
 ## SCRIPTS
-Basics scripts used for tutorials.
+Basics scripts used from tutorials.
 * Inputs Controls & Script.
 * Movement Script.
 * AI Enemy Patrolling.
