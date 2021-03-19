@@ -1,9 +1,11 @@
 ## SCRIPTS
 Basics scripts used for tutorials.
-* Inputs Controls & Script
-* Movement Script
-* AI Enemy Patrolling
-* Player Combat
+* Inputs Controls & Script.
+* Movement Script.
+* AI Enemy Patrolling.
+* Player Combat.
+* GameManager.
+
 
 I implemented a **Coin Collection** script from another tutorial , that added 10 points to the score with every coin. _But it was created outside the script folder and every time I moved it into folder it would duplicate. I left were it was because it was working, but I would like to know what was causing it to duplicate._ 
 
