@@ -8,6 +8,7 @@ With the level being confined in one screen I wanted to use caves and surface ar
 With the prefabs created in class, a TileGrid and assets taken from Unity Store. I mapped out a simple layout to the level, changing a bits from my original sketch/idea.
 
 **Red Boxes** are the Area Effectors that function as elevators.
+
 **Blue Boxes** are Buoyancy Effectors that will let player float, avoid fall damage.
 
 ## DESIGN
