@@ -25,3 +25,7 @@ After the Playtest. I read through my responses and did the following edits
 * Expanded the camera at the button also so players could see an area be unlocked. 
 * Researched how to add coins collectables to help guide the players to end goal and function with the score UI
 * Tried to add Shooting but couldn't wrap my head around code. My collision wasn't working and player shoots to fast.
+
+
+***
+
