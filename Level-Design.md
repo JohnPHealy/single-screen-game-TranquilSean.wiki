@@ -28,11 +28,15 @@ To flesh out the level I used multiply TileGrids:
 
 ![TileGrids list](https://cdn.discordapp.com/attachments/822187451237400588/822276533884289064/unknown.png)
 
-### Final Level Design and Layout
+### Updated Level Design and Layout
 
 ![Level Complete](https://cdn.discordapp.com/attachments/822187451237400588/822189481687777320/FINAL_LEVEL.png)
 
 Changed the Platforms.
+
 Added Coins.
+
 Added Decorative Tiles.
+
 Added Exit & End Screen.
+
